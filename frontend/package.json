@@ -1,0 +1,25 @@
+{
+  "name": "regloop-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "video": "remotion studio remotion/index.ts --port=3001",
+    "video:render": "remotion render remotion/index.ts RegLoopShortDemo out/regloop-short-demo.mp4 --port=3001"
+  },
+  "dependencies": {
+    "next": "^15.1.6",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@remotion/cli": "^4.0.390",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "remotion": "^4.0.390",
+    "typescript": "^5"
+  }
+}

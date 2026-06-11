@@ -1,0 +1,11 @@
+fastapi>=0.115
+uvicorn[standard]>=0.32
+sqlalchemy>=2.0
+pydantic>=2.9
+python-multipart>=0.0.12
+python-dotenv>=1.0
+pypdf>=5.0
+openai>=1.0.0
+fpdf2>=2.8
+# For PostgreSQL in production, also install:
+# psycopg2-binary>=2.9
